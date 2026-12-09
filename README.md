@@ -21,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1720-decode-xored-array](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1720-decode-xored-array/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2073-time-needed-to-buy-tickets](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2256-minimum-average-difference](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2317-maximum-xor-after-operations](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2317-maximum-xor-after-operations/) | Medium |
 | [3115-maximum-prime-difference](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3115-maximum-prime-difference/) | Medium |
@@ -53,6 +54,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0054-spiral-matrix](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0054-spiral-matrix/) | Medium |
 | [0498-diagonal-traverse](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0498-diagonal-traverse/) | Medium |
 | [0735-asteroid-collision](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
+| [2073-time-needed-to-buy-tickets](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -240,4 +242,8 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 <!---LeetCode Topics End-->
