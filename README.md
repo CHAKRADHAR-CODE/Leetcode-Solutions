@@ -23,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1979-find-greatest-common-divisor-of-array](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2256-minimum-average-difference](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2317-maximum-xor-after-operations](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2317-maximum-xor-after-operations/) | Medium |
 | [3115-maximum-prime-difference](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3115-maximum-prime-difference/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
@@ -41,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0202-happy-number](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0202-happy-number/) | Easy |
 | [0268-missing-number](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -55,6 +57,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0498-diagonal-traverse](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0498-diagonal-traverse/) | Medium |
 | [0735-asteroid-collision](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
