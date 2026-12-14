@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0485-max-consecutive-ones](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0498-diagonal-traverse](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0498-diagonal-traverse/) | Medium |
 | [0735-asteroid-collision](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
+| [0848-shifting-letters](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0848-shifting-letters/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1720-decode-xored-array](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1720-decode-xored-array/) | Easy |
@@ -91,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0020-valid-parentheses](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0020-valid-parentheses/) | Easy |
 | [0392-is-subsequence](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0443-string-compression](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0443-string-compression/) | Medium |
+| [0848-shifting-letters](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0848-shifting-letters/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
@@ -182,6 +184,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0848-shifting-letters](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0848-shifting-letters/) | Medium |
 | [2256-minimum-average-difference](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3904-smallest-stable-index-ii/) | Medium |
