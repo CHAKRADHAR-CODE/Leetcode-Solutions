@@ -63,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2073-time-needed-to-buy-tickets](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
+| [3894-traffic-signal-color](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -102,6 +103,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -159,6 +161,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3871-count-commas-in-range-ii](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/4061-minimum-queen-moves-to-reach-target/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
