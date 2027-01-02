@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0268-missing-number](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Matrix
@@ -100,6 +101,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/CHAKRADHAR-CODE/Leetcode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
